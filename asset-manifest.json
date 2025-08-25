@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/nwitter/static/css/main.c68d77d3.css",
+    "main.js": "/nwitter/static/js/main.4a772853.js",
+    "index.html": "/nwitter/index.html",
+    "main.c68d77d3.css.map": "/nwitter/static/css/main.c68d77d3.css.map",
+    "main.4a772853.js.map": "/nwitter/static/js/main.4a772853.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.c68d77d3.css",
+    "static/js/main.4a772853.js"
+  ]
+}
